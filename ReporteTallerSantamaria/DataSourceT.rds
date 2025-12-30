@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RptDataSource xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" Name="DataSourceT">
+  <ConnectionProperties>
+    <Extension>SQL</Extension>
+    <ConnectString>Data Source=DESKTOP-6C53PKU;Initial Catalog=DBTallerSA</ConnectString>
+  </ConnectionProperties>
+  <DataSourceID>deee68eb-f6f3-4477-9054-26de96d592f3</DataSourceID>
+</RptDataSource>

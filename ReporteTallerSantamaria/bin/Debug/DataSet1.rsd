@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SharedDataSet xmlns="http://schemas.microsoft.com/sqlserver/reporting/2010/01/shareddatasetdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
+  <DataSet Name="DataSet1">
+    <Query>
+      <DataSourceReference>DataSourceT</DataSourceReference>
+      <CommandText>SELECT v.idVentaSantamaria       AS IdVenta,
+       p.idProductoSantamaria    AS IdProducto,
+       p.productoSantamaria      AS Producto,
+       p.empresaProductoSantamaria AS Empresa,
+       p.calidadProductoSantamaria AS Calidad,
+       p.precioProductoSantamaria  AS Precio,
+       ve.idVehiculoSantamaria   AS IdVehiculo,
+       ve.modeloSantamaria       AS Modelo,
+       ve.marcaSantamaria        AS Marca,
+       v.Registro,
+       v.Modificación
+FROM VentaSantamaria v
+INNER JOIN ProductoSantamaria p
+    ON v.idProductoSantamaria = p.idProductoSantamaria
+INNER JOIN VehiculoSantamaria ve
+    ON v.idVehiculoSantamaria = ve.idVehiculoSantamaria;
+</CommandText>
+    </Query>
+    <Fields>
+      <Field Name="IdVenta">
+        <DataField>IdVenta</DataField>
+        <rd:TypeName>System.Int32</rd:TypeName>
+      </Field>
+      <Field Name="IdProducto">
+        <DataField>IdProducto</DataField>
+        <rd:TypeName>System.Int32</rd:TypeName>
+      </Field>
+      <Field Name="Producto">
+        <DataField>Producto</DataField>
+        <rd:TypeName>System.String</rd:TypeName>
+      </Field>
+      <Field Name="Empresa">
+        <DataField>Empresa</DataField>
+        <rd:TypeName>System.String</rd:TypeName>
+      </Field>
+      <Field Name="Calidad">
+        <DataField>Calidad</DataField>
+        <rd:TypeName>System.String</rd:TypeName>
+      </Field>
+      <Field Name="Precio">
+        <DataField>Precio</DataField>
+        <rd:TypeName>System.Double</rd:TypeName>
+      </Field>
+      <Field Name="IdVehiculo">
+        <DataField>IdVehiculo</DataField>
+        <rd:TypeName>System.Int32</rd:TypeName>
+      </Field>
+      <Field Name="Modelo">
+        <DataField>Modelo</DataField>
+        <rd:TypeName>System.String</rd:TypeName>
+      </Field>
+      <Field Name="Marca">
+        <DataField>Marca</DataField>
+        <rd:TypeName>System.String</rd:TypeName>
+      </Field>
+      <Field Name="Registro">
+        <DataField>Registro</DataField>
+        <rd:TypeName>System.DateTime</rd:TypeName>
+      </Field>
+      <Field Name="Modificación">
+        <DataField>Modificación</DataField>
+        <rd:TypeName>System.DateTime</rd:TypeName>
+      </Field>
+    </Fields>
+  </DataSet>
+</SharedDataSet>

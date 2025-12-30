@@ -1,0 +1,66 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GestionVentasTallerSantamaria", "GestionVentasTallerSantamaria\GestionVentasTallerSantamaria.csproj", "{D3C0119F-0C9D-4CB4-BD3C-283E4A504611}"
+EndProject
+Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "APITaller", "APITaller\", "{9A562396-B16C-E0FE-1D93-4C6858C3CC33}"
+	ProjectSection(WebsiteProperties) = preProject
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.7.2"
+		Debug.AspNetCompiler.VirtualPath = "/localhost_63329"
+		Debug.AspNetCompiler.PhysicalPath = "APITaller\"
+		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_63329\"
+		Debug.AspNetCompiler.Updateable = "true"
+		Debug.AspNetCompiler.ForceOverwrite = "true"
+		Debug.AspNetCompiler.FixedNames = "false"
+		Debug.AspNetCompiler.Debug = "True"
+		Release.AspNetCompiler.VirtualPath = "/localhost_63329"
+		Release.AspNetCompiler.PhysicalPath = "APITaller\"
+		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_63329\"
+		Release.AspNetCompiler.Updateable = "true"
+		Release.AspNetCompiler.ForceOverwrite = "true"
+		Release.AspNetCompiler.FixedNames = "false"
+		Release.AspNetCompiler.Debug = "False"
+		VWDPort = "63329"
+		SlnRelativePath = "APITaller\"
+		DefaultWebSiteLanguage = "Visual C#"
+	EndProjectSection
+EndProject
+Project("{F14B399A-7131-4C87-9E4B-1186C45EF12D}") = "ReporteTallerSantamaria", "ReporteTallerSantamaria\ReporteTallerSantamaria.rptproj", "{96E965C9-AFE9-5F24-91A9-FE163BD5B7A3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		DebugLocal|Any CPU = DebugLocal|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D3C0119F-0C9D-4CB4-BD3C-283E4A504611}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D3C0119F-0C9D-4CB4-BD3C-283E4A504611}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D3C0119F-0C9D-4CB4-BD3C-283E4A504611}.DebugLocal|Any CPU.ActiveCfg = Debug|Any CPU
+		{D3C0119F-0C9D-4CB4-BD3C-283E4A504611}.DebugLocal|Any CPU.Build.0 = Debug|Any CPU
+		{D3C0119F-0C9D-4CB4-BD3C-283E4A504611}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D3C0119F-0C9D-4CB4-BD3C-283E4A504611}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9A562396-B16C-E0FE-1D93-4C6858C3CC33}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9A562396-B16C-E0FE-1D93-4C6858C3CC33}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9A562396-B16C-E0FE-1D93-4C6858C3CC33}.DebugLocal|Any CPU.ActiveCfg = Debug|Any CPU
+		{9A562396-B16C-E0FE-1D93-4C6858C3CC33}.DebugLocal|Any CPU.Build.0 = Debug|Any CPU
+		{9A562396-B16C-E0FE-1D93-4C6858C3CC33}.Release|Any CPU.ActiveCfg = Debug|Any CPU
+		{9A562396-B16C-E0FE-1D93-4C6858C3CC33}.Release|Any CPU.Build.0 = Debug|Any CPU
+		{96E965C9-AFE9-5F24-91A9-FE163BD5B7A3}.Debug|Any CPU.ActiveCfg = Debug
+		{96E965C9-AFE9-5F24-91A9-FE163BD5B7A3}.Debug|Any CPU.Build.0 = Debug
+		{96E965C9-AFE9-5F24-91A9-FE163BD5B7A3}.Debug|Any CPU.Deploy.0 = Debug
+		{96E965C9-AFE9-5F24-91A9-FE163BD5B7A3}.DebugLocal|Any CPU.ActiveCfg = DebugLocal
+		{96E965C9-AFE9-5F24-91A9-FE163BD5B7A3}.DebugLocal|Any CPU.Build.0 = DebugLocal
+		{96E965C9-AFE9-5F24-91A9-FE163BD5B7A3}.Release|Any CPU.ActiveCfg = Release
+		{96E965C9-AFE9-5F24-91A9-FE163BD5B7A3}.Release|Any CPU.Build.0 = Release
+		{96E965C9-AFE9-5F24-91A9-FE163BD5B7A3}.Release|Any CPU.Deploy.0 = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {25DBCA97-311E-415E-A7A9-B3C76548C48C}
+	EndGlobalSection
+EndGlobal

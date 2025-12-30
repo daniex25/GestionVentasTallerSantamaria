@@ -1,0 +1,12 @@
+
+*.config
+
+*.db
+
+*.db-shm
+
+*.db-wal
+
+*.v2
+
+*.vsidx
